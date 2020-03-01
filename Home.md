@@ -1,4 +1,4 @@
-# IKEA DUKTIG Microwave Timer
+# IKEA DUKTIG Microwave Timer [![Go to Italian version](https://raw.githubusercontent.com/wiki/bobboteck/IkeaDuktigMicrowaveTimer/images/80x40-Italy.png)](Home-IT.md)
 
 IKEA DUKTIG it is a simple toy for our children, it only has a dummy induction hob that can be turned on electronically, to give the feeling of a real kitchen.
 
@@ -6,9 +6,15 @@ One day my daughter, seeing me use the "real" microwave in the kitchen, said to 
 
 ![IKEA DUKTIG](https://www.ikea.com/it/it/images/products/duktig-play-kitchen__0756010_PE754469_S5.JPG?f=xs)
 
-This is the final result
+In this photo you can see the final result:
 
-[[/images/Ikea-duktig-microwave-timer.jpg|IKEA DUKTIG with Timer]]
+![IKEA DUKTIG with Timer](https://raw.githubusercontent.com/wiki/bobboteck/IkeaDuktigMicrowaveTimer/images/Ikea-duktig-microwave-timer.jpg)
+
+While here is a video showing how it works:
+
+[![](http://img.youtube.com/vi/e_eooSRmjGg/0.jpg)](http://www.youtube.com/watch?v=e_eooSRmjGg "")
+
+As you can see, there is a lot of free space in the front panel, in the final analysis I chose this solution that closes everything, in the future I could use that space to add other features.
 
 ## Components
 
@@ -16,7 +22,7 @@ Head over to [Bill of Material](https://github.com/bobboteck/IkeaDuktigMicrowave
 
 ## Program Arduino
 
-You can program the Arduino Mini Pro before assembling the Timer. This [page](https://github.com/bobboteck/IkeaDuktigMicrowaveTimer/wiki/Programming-the-Arduino) show hot to program it, and here an explain of [code](https://github.com/bobboteck/IkeaDuktigMicrowaveTimer/wiki/Code-explain).
+You can program the Arduino Mini Pro before assembling the Timer. This [page](https://github.com/bobboteck/IkeaDuktigMicrowaveTimer/wiki/Programming-the-Arduino) show how to program it, and here an explain of [code](https://github.com/bobboteck/IkeaDuktigMicrowaveTimer/wiki/Code-explain).
 
 ## Assembly
 
